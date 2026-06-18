@@ -1,0 +1,6 @@
+1. Dataset was cleaned by handling missing values and duplicates.
+2. Statistical summaries provided insights into data distribution.
+3. Correlation heatmap identified relationships among variables.
+4. Boxplots helped detect potential outliers.
+5. Histograms and pairplots revealed patterns and trends.
+6. The dataset is now ready for predictive modeling or further analysis.
